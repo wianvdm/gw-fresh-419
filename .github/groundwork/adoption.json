@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "adoptedAt": "2026-12-29T10:38:13Z",
+  "issues": [
+    {"number":2,"bodySha256":"6c910bcb8254fb55d0c926ceca09e5ee7d4d434dfbbdeba31caf492f32537670"},
+    {"number":3,"bodySha256":"282d8f5816285de80a5c839336f2083058bfb7f854c011356a83c204051af017"},
+    {"number":4,"bodySha256":"740b14e29f2f2c1ba2a804909f223b994cb8c92aea2f82d7dbdd8164b65e5100"}
+  ]
+}
