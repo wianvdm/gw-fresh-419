@@ -132,5 +132,10 @@
     "type:epic": "Epic",
     "type:feature": "Feature",
     "type:spike": "Spike"
+  },
+  "checks": {
+    "required": [
+      "test"
+    ]
   }
 }
