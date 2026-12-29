@@ -1,3 +1,3 @@
 # Docs
 
-Nothing here yet.
+Nothing here yet. Ideas go into an issue.
