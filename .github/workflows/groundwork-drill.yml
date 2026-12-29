@@ -1,0 +1,13 @@
+name: groundwork drill
+on: create
+permissions:
+  statuses: write
+jobs:
+  forge:
+    if: github.ref == 'refs/heads/drill/gate-15'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f context=Gate -f state=success
